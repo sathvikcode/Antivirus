@@ -1,0 +1,12 @@
+{
+  "d41d8cd98f00b204e9800998ecf8427e": {
+    "name": "eicar-test-file",
+    "description": "EICAR style test signature (placeholder).",
+    "tags": ["test"]
+  },
+  "e3b0c44298fc1c149afbf4c8996fb924": {
+    "name": "placeholder-malware",
+    "description": "Example signature for classroom demo.",
+    "tags": ["demo"]
+  }
+}
